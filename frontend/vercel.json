@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://tugasweek13pengweb-production.up.railway.app/api/:path*"
+    }
+  ]
+}
